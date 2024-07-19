@@ -21,11 +21,9 @@ Next to configure is wireguard - Having the printer talking to a VPN itself, wit
 
 Also some setup of xbindkeys is considered, in combination with a connected input device.
 
-
 Pictures:
-aptitude on the KLP1  
 ![photo_2024-07-19_16-20-15](https://github.com/user-attachments/assets/a157a7a0-0c1c-4c86-b418-d942d57b4df8)
+aptitude on the KLP1  
 
-
-xeyes on the printer touch screen is likely a relatively uncommon sight.  
 ![photo_2024-07-19_16-20-28](https://github.com/user-attachments/assets/419836a1-2e0b-48bc-96a5-4b828f615bee)
+xeyes on the printer touch screen is likely a relatively uncommon sight.  
