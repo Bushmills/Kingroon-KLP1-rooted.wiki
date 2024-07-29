@@ -4,7 +4,7 @@ Default user is mks, and it is running an sshd, listening to port 22. Passwort i
 
 Same password has been set for root account.
 
-The Armbian instalation comes with many tools which can be considered common for a Linux installation, but not necessarily for a 3D printer. Anyway, also package installation tools like apt, aptitude etc are present, so feel free to add or remove what you consider necessary or unnecessary. For example, midnight commander comes preinstalled, htop, wireguard, tmux.
+The Armbian instalation comes with many tools which can be considered common for a Linux installation, but not necessarily for a 3D printer. Anyway, also package installation tools like apt, aptitude etc are present, so feel free to add or remove what you consider necessary or unnecessary. For example, midnight commander comes preinstalled, htop, wireguard, tmux. My major issue with preinstalled firmware is that the used Linux distribution isn't current (Debian buster, which is at the moment of writing oldstable).
 
 The graphical interface is running on X11. You can install a movie player like mpv, and play videos on it's touchscreen.
 
