@@ -18,15 +18,17 @@ Anyway, the keyboard has more use on that printer: After switching virtual conso
 fbterm can be launched, useful because of the great ease it allows to choose font size, and therefore text resolution (fbterm -s 20   # adjust number according preference. Higher number means larger font)
 
 Oh right, I shouldn't assume familiarity with Linux. Here's therefore a short "cheat list":  
+  
 assuming keyboard connected and console open, or logged in with ssh or putty:  
-su -                          # become root. defaults to password  makerbase  
-apt update                    # refresh list of available software packages   
-apt install package           # install package named "package" from internet  
+  
+`su -`                        # become root. defaults to password  makerbase  
+`apt update`                  # refresh list of available software packages   
+`apt install package`         # install package named "package" from internet  
                               # for example, `apt install fbterm`  
-dpkg -l                       # list installed packages, pagewise  
-aptitude                      # interactive package management program.  
+`dpkg -l`                     # list installed packages, pagewise  
+`aptitude`                    # interactive package management program.  
                               # ctrl-t for menu.  
-mc                            # interactive file manager, resembles Norton Commander  
+`mc`                          # interactive file manager, resembles Norton Commander  
                               # AFAIR is it pre-installed. Otherwise, `apt install mc` to install it.  
 
 
