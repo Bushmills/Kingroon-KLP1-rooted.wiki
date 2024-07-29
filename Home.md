@@ -15,7 +15,7 @@ Of course have I also installed public ssh keys on the printer, for passwordless
 A keyboard, connected to one of the USB ports of the printer, works nicely. Mouse works too, but no mouse pointer visible.
 Anyway, the keyboard has more use on that printer: After switching virtual console (Ctrl-Alt-F1 or F2) and pressing the Enter key, a shell is also available locally.
 
-fbterm can be launched, useful because of the great ease it allows to choose font size, and therefore text resolution.
+fbterm can be launched, useful because of the great ease it allows to choose font size, and therefore text resolution (fbterm -s <size>   # where size would be a positive integer.  8 for very small, 32 for rather big, anything else between)
 
 Next to configure is wireguard - Having the printer talking to a VPN itself, without the need of forwarding any ports while it remains accessable under a static IP address when not on the same network may be useful for those 3D printer control programs like OctoPrint or MobileRaker running on a mobile device.
 
