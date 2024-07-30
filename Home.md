@@ -26,8 +26,7 @@ assuming keyboard connected and console open, or logged in with ssh or putty:
 `apt install package`         # install package named "package" from internet  
                               # for example, `apt install fbterm`  
 `dpkg -l`                     # list installed packages, pagewise  
-`aptitude`                    # interactive package management program.  
-                              # ctrl-t for menu.  
+`aptitude`                    # interactive package management program. Ctrl-t for menu.  
 `mc`                          # interactive file manager, resembles Norton Commander  
                               # AFAIR is it pre-installed. Otherwise, `apt install mc` to install it.  
 
